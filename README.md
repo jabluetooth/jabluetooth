@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey there! I'm Fil Heinz 👋🤖
+# Hey there! I'm Fil Heinz 👋
 
 ### `Computer Engineer` · `AI Integrator` · `Automation Addict`
 
