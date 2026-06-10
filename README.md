@@ -1,89 +1,91 @@
-<div align="center">
-
 # Hey there! I'm Fil Heinz 👋
 
-### `Next.js Developer` · `TypeScript` · `AI Integrator`
+### `Automation & AI Solutions Engineer` · `n8n / REST / Webhooks` · `Python & TypeScript`
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.filheinzrelatorre.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://ph.linkedin.com/in/filheinzrelatorre)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:filheinz27@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jabluetooth)
 
-</div>
-
 ---
 
 ```yaml
 name: Fil Heinz O. Re La Torre
-location: Silay City, Negros Occidental 🇵🇭
+location: Silay City, Negros Occidental 🇵🇭 (Remote)
 education: BS Computer Engineering @ TUP-Visayas
-current_role: Cloud Support @ Breen Design Group
-superpower: Shipping production Next.js apps from Figma to Vercel — with AI built in
+focus: Building automations & integrations that go live in days, not months
+superpower: Wiring CRMs, APIs, databases, and LLMs into reliable end-to-end workflows
 ```
 
 ---
 
 ## ⚡ What I Do
 
-I build **production-grade frontend systems** in Next.js — translating Figma designs into pixel-accurate, component-driven UIs that perform well and scale cleanly. I work in TypeScript and Tailwind CSS, care about Core Web Vitals, and have a habit of shipping with minimal oversight. Whether it's a multi-brand marketing site, an AI-driven SaaS dashboard, or a cross-platform mobile app — I take full ownership from architecture to deployment.
+I build **practical automation and integration solutions** — connecting CRMs, ops platforms, AI services, and databases into workflows that just run. I work in **n8n, Python, and TypeScript**, design **REST/webhook/OAuth integrations**, and put **LLMs to work on real business processes** (content generation, document tailoring, support triage, semantic dedup). I care about systems that don't block, don't lose state, and degrade gracefully when an upstream API misbehaves.
 
-> _"Build it clean, ship it fast, make it maintainable."_
+> *"Automate what a computer should do, surface what a human needs to see."*
 
 ---
 
 ## 🔥 Featured Projects
 
-### 🤖 [Bonny-AI](https://github.com/jabluetooth/bonny-ai)
-An intent-driven web platform that replaced traditional navigation with a context-aware AI interface. The LLM doesn't just chat — it **renders React components in real-time** based on conversation context. Built end-to-end on Next.js with Supabase auth, dynamic routing, and server actions.
+### 🎯 [Match](https://github.com/jabluetooth/match) — AI Job-Matching SaaS with an n8n Automation Backend &nbsp; · &nbsp; [live ↗](https://match-nu-gold.vercel.app)
 
-`Next.js 16` · `TypeScript` · `Tailwind CSS` · `Supabase` · `Framer Motion` · `Radix UI` · `Vercel`
+A thin Next.js app talking to a **6-webhook n8n backend over signed (`x-webhook-secret`) calls**. Long-running work — scraping, LLM scoring, resume tailoring, PDF rendering — runs **asynchronously** in n8n while the app polls Postgres for completion, so the UI never blocks or loses state. Integrates JSearch, RSS feeds, NewsData.io, Groq, PDFShift, and Gmail; defensive LLM-JSON parsing degrades visibly instead of breaking.
 
-### 🎯 [Match](https://github.com/jabluetooth/match)
-An AI-powered job matching SaaS. Parses uploaded resumes, scrapes live job listings, and scores compatibility — with an automated research pipeline that emails candidates when results are ready. Features a full dashboard with pipeline visualization, application tracking, and resume tailoring.
+`n8n` · `Webhooks` · `Next.js` · `TypeScript` · `PostgreSQL / Prisma` · `Groq` · `Clerk` · `Vercel`
 
-`Next.js` · `TypeScript` · `Tailwind CSS` · `Supabase` · `n8n` · `Vercel`
+### 📰 [ZeroPress](https://github.com/jabluetooth/zeropress) — Zero-Touch AI Content Pipeline &nbsp; · &nbsp; [live ↗](https://zeropressv1.vercel.app)
 
-### 💪 [Se7en](https://github.com/jabluetooth/se7en)
-A full-featured gym tracking app with a 7-day rotating cycle model, AI coach (RAG + Groq), and shareable workout cards. Offline-first with real-time Firestore sync. Built with React Native + Expo but architected like a production web app — typed schema, component library, state machines, clean separation of concerns.
+A **37-node n8n pipeline** that runs every 6 hours (or on demand): scans 4 trend sources, dedupes and ranks, selects a topic with an LLM + brand-safety gate, researches it via parallel Google Search queries, writes a 1,500–2,500 word SEO article, generates a cover image, publishes via an authenticated REST API, emails subscribers, and logs every run — **fully autonomous, $0/month infra**.
 
-`React Native` · `Expo` · `TypeScript` · `Firebase` · `Zustand` · `Neon (pgvector)` · `Groq`
+`n8n` · `Groq` · `Hugging Face FLUX` · `SerpAPI` · `Supabase` · `Brevo` · `REST API` · `Next.js`
+
+### 🤖 Help Scout → AI Knowledge-Base Automation
+
+A **35-node n8n workflow** that turns resolved support tickets into reviewed KB articles: webhook intake → conversation extraction → LLM-drafted article + summary → **human review in Airtable** → auto-publish to Help Scout Docs API → Slack notify. Uses **Gemini embeddings + Pinecone** for semantic de-duplication so it never publishes redundant articles.
+
+`n8n` · `Webhooks` · `Groq` · `Gemini Embeddings` · `Pinecone` · `Airtable` · `Help Scout API` · `Slack`
+
+### 💪 [Se7en](https://github.com/jabluetooth/se7en) — AI-Coached Fitness App (RAG)
+
+An offline-first React Native app whose **AI coach uses retrieval-augmented generation**: HuggingFace embeddings stored in **Neon pgvector**, retrieved per query and fed to Groq Llama 3.3 70B. Typed schema, custom chart library, state machines over booleans.
+
+`React Native` · `Expo` · `TypeScript` · `Firebase` · `Neon (pgvector)` · `Groq` · `RAG`
+
+### 🧠 [Bonny-AI](https://github.com/jabluetooth/bonny-ai) — Conversational Portfolio
+
+A database-first portfolio where an **LLM renders React components in real time** based on conversation context, with intent detection and a secure Google-OAuth admin dashboard.
+
+`Next.js` · `TypeScript` · `Supabase` · `OAuth` · `LLM` · `Framer Motion`
 
 ---
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
 | | |
-|---|---|
-| **Languages** | ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) |
-| **Frameworks** | ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=white) |
-| **AI / ML** | ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) |
-| **Databases** | ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) |
+| --- | --- |
+| **Automation** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=for-the-badge&logo=zapier&logoColor=white) |
+| **Integrations** | ![REST](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![Webhooks](https://img.shields.io/badge/Webhooks-1A73E8?style=for-the-badge&logo=webhooks&logoColor=white) ![OAuth](https://img.shields.io/badge/OAuth_2.0-3C4043?style=for-the-badge&logo=auth0&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
+| **Languages** | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=postgresql&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) |
+| **AI / LLM** | ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white) |
+| **Data & Backend** | ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) |
+| **Frameworks** | ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) |
 | **Cloud & DevOps** | ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=jabluetooth&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jabluetooth&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170"/>
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jabluetooth&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
 
 ---
 
-## 🧠 Currently Exploring
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jabluetooth&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/jabluetooth)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jabluetooth&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/jabluetooth)
 
-- ⚡ **Core Web Vitals & Performance** — obsessing over LCP, CLS, and INP in production Next.js apps
-- 🗂️ **Headless CMS** — Sanity and Payload for content-driven Next.js sites
-- 🤖 **AI-augmented UI** — components that adapt based on LLM context, not just user input
+---
+
+## 🧭 How I Work
+
+- ⚡ **Ship fast, ship live** — I scope, build, and deploy solutions that go into production in days, not quarters.
+- 🔌 **Integration-first** — REST, webhooks, OAuth, and signed server-to-server callbacks; I make systems talk to each other reliably.
+- 🛡️ **Resilient by design** — async orchestration, defensive parsing, auth & secrets handling, and graceful failure over silent breakage.
+- 📝 **Documented & adoptable** — I leave behind clear docs so the next person (or client) can run and extend the work.
 
 ---
 
@@ -91,6 +93,6 @@ A full-featured gym tracking app with a 7-day rotating cycle model, AI coach (RA
 
 ![Profile Views](https://komarev.com/ghpvc/?username=jabluetooth&style=for-the-badge&color=blueviolet)
 
-*Built with caffeine, curiosity, and an unhealthy obsession with clean component architecture* ☕🔧
+*Built with caffeine, curiosity, and a habit of automating the boring parts* ☕⚙️
 
 </div>
