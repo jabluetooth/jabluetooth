@@ -93,6 +93,8 @@ A **35-node n8n workflow** that turns resolved support tickets into reviewed KB 
 - 🛡️ **Resilient by design** - async orchestration, defensive parsing, auth & secrets handling, and graceful failure over silent breakage.
 - 📝 **Documented & adoptable** - I leave behind clear docs so the next person (or client) can run and extend the work.
 
+Every project repo README below follows the same structure: [`TEMPLATE.md`](TEMPLATE.md).
+
 ---
 
 <div align="center">
