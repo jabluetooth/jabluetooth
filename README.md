@@ -81,8 +81,10 @@ A **35-node n8n workflow** that turns resolved support tickets into reviewed KB 
 
 ---
 
-[![GitHub Stats](https://github-readme-stats-lake-six-42.vercel.app/api?username=jabluetooth&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)](https://github.com/jabluetooth)
-[![Top Languages](https://github-readme-stats-lake-six-42.vercel.app/api/top-langs/?username=jabluetooth&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/jabluetooth)
+<p align="center">
+<a href="https://github.com/jabluetooth"><img height="195" src="https://github-readme-stats-lake-six-42.vercel.app/api?username=jabluetooth&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" /></a>
+<a href="https://github.com/jabluetooth"><img height="195" src="https://github-readme-stats-lake-six-42.vercel.app/api/top-langs/?username=jabluetooth&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" /></a>
+</p>
 
 ---
 
