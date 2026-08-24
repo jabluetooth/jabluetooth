@@ -29,25 +29,25 @@ I build **practical automation and integration solutions** - connecting CRMs, op
 
 ## 🔥 Featured Projects
 
-### 🎯 [Match](https://github.com/jabluetooth/match) - AI Job-Matching SaaS with an n8n Automation Backend &nbsp; · &nbsp; [live ↗](https://matchby.filheinzrelatorre.com)
+### 🎯 [Match](https://github.com/jabluetooth/match) - AI Job-Matching SaaS with an n8n Automation Backend &nbsp; · &nbsp; [live ↗](https://match-nu-gold.vercel.app)
 
 A thin Next.js app talking to a **6-webhook n8n backend over signed (`x-webhook-secret`) calls**. Long-running work - scraping, LLM scoring, resume tailoring, PDF rendering - runs **asynchronously** in n8n while the app polls Postgres for completion, so the UI never blocks or loses state. Integrates JSearch, RSS feeds, NewsData.io, Groq, PDFShift, and Gmail; defensive LLM-JSON parsing degrades visibly instead of breaking.
 
 `n8n` · `Webhooks` · `Next.js` · `TypeScript` · `PostgreSQL / Prisma` · `Groq` · `Clerk` · `Vercel`
 
-### 📰 [ZeroPress](https://github.com/jabluetooth/zeropress) - Zero-Touch AI Content Pipeline &nbsp; · &nbsp; [live ↗](https://zeropressby.filheinzrelatorre.com)
+### 📰 [ZeroPress](https://github.com/jabluetooth/zeropress) - Zero-Touch AI Content Pipeline &nbsp; · &nbsp; [live ↗](https://zeropressv1.vercel.app)
 
 A **37-node n8n pipeline** that runs every 6 hours (or on demand): scans 4 trend sources, dedupes and ranks, selects a topic with an LLM + brand-safety gate, researches it via parallel Google Search queries, writes a 1,500-2,500 word SEO article, generates a cover image, publishes via an authenticated REST API, emails subscribers, and logs every run. **Fully autonomous, $0/month infra.**
 
 `n8n` · `Groq` · `Hugging Face FLUX` · `SerpAPI` · `Supabase` · `Brevo` · `REST API` · `Next.js`
 
-### 🔍 [Mimo](https://github.com/jabluetooth/mimo) - RAG-Powered Internal Knowledge Assistant &nbsp; · &nbsp; [live ↗](https://mimoby.filheinzrelatorre.com)
+### 🔍 [Mimo](https://github.com/jabluetooth/mimo) - RAG-Powered Internal Knowledge Assistant &nbsp; · &nbsp; [live ↗](https://mimo-one-delta.vercel.app)
 
 Retrieval → reranking → confidence-gated generation, with per-claim citations and an explicit refusal path instead of hallucinated answers. Measured against the live system, not a local mock: **100% retrieval accuracy (25/25)** and **100% prompt-injection resistance (12/12)** on its eval suite, with a documented before/after threshold tuning pass.
 
 `n8n` · `Groq` · `Qdrant` · `HuggingFace` · `JWT / RBAC` · `Postgres`
 
-### 🩺 [Insight](https://github.com/jabluetooth/insight) - AI Root-Cause Copilot for n8n Failures &nbsp; · &nbsp; [live ↗](https://insightby.filheinzrelatorre.com)
+### 🩺 [Insight](https://github.com/jabluetooth/insight) - AI Root-Cause Copilot for n8n Failures &nbsp; · &nbsp; [live ↗](https://insight-azure-five.vercel.app)
 
 Paste a failed n8n execution and get a plain-English diagnosis of which node broke and why, instead of reading raw execution JSON by hand. Can auto-install its own error-monitoring workflow onto a connected n8n instance via a narrowly-scoped, disclosed write-access model.
 
