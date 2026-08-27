@@ -14,7 +14,6 @@ name: Fil Heinz O. Re La Torre
 location: Silay City, Negros Occidental 🇵🇭 (Remote)
 education: BS Computer Engineering @ TUP-Visayas
 focus: Building automations & integrations that go live in days, not months
-superpower: Wiring CRMs, APIs, databases, and LLMs into reliable end-to-end workflows
 ```
 
 ---
